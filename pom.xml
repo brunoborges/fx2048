@@ -17,7 +17,7 @@
         <maven.compiler.release>25</maven.compiler.release>
         <javafx.version>27.0.1.1</javafx.version>
         <javafx.maven.plugin.version>0.0.8</javafx.maven.plugin.version>
-        <jpro.version>2026.3.1</jpro.version>
+        <jpro.version>2026.5.0</jpro.version>
         <junit.jupiter.version>6.1.3</junit.jupiter.version>
         <maven.surefire.plugin.version>3.6.1</maven.surefire.plugin.version>
         <main.class>io.github.brunoborges.fx2048.app.AppLauncher</main.class>
